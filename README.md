@@ -1,7 +1,5 @@
 # end-to-end-analysis
 
-Got it 👍 Since this is your **final internship project**, I’ll make a professional **README.md** file for GitHub that explains your Walmart Sales Analysis project clearly. You can place this README in your repo along with your scripts, dataset, and PPT.
-
 ## 📌 Overview
 
 This project was developed as part of my **Summer Internship at HCL Guvi**. The objective was to analyze Walmart sales data, clean and process it using Python, run SQL queries for business insights, and build an interactive **Excel dashboard** to visualize sales trends and key metrics.
