@@ -75,6 +75,4 @@ This project was developed as part of my **Summer Internship at HCL Guvi**. The 
 👤 **Tushar Tiwari**
 Summer Internship – HCL Guvi
 
----
 
-Do you want me to also **add screenshot placeholders** of your Excel dashboard (with Markdown image links), so when you upload snapshots, they’ll appear in the README?
